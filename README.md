@@ -1,11 +1,11 @@
 # The Funniest Gym Excuse
 
-[![make.fun](https://make.fun/badge/competition/u-ronigrv-the-funniest-gym-excuse-59c7324c)](https://make.fun/c/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![make.fun entry](https://make.fun/badge/entry/u-ronigrv-the-funniest-gym-excuse-59c7324c)](https://make.fun/c/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![make.fun bounty $2](https://make.fun/badge/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)](https://make.fun/c/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![make.fun · u-ronigrv-the-funniest-gym-excuse-59c7324c](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/mift2609/u-ronigrv-the-funniest-gym-excuse-59c7324c/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/mift2609/u-ronigrv-the-funniest-gym-excuse-59c7324c/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 
 One line: the funniest excuse for skipping the gym today. An entry for the
-[The Funniest Gym Excuse](https://make.fun/c/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[The Funniest Gym Excuse](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
 bounty on make.fun.
 
 ## The excuse
@@ -15,6 +15,6 @@ bounty on make.fun.
 ## Run
 
 ```sh
-python3 write_entry.py
+python3 main.py
 # writes the excuse to /output/entry.txt
 ```
